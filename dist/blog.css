@@ -176,6 +176,8 @@
 .site-header nav a:hover { color:var(--green);background:#eeeee4; }
 .site-header nav a.active { color:var(--green);background:#e5eade; }
 .site-header nav a.active:after { display:none; }
+.site-header .code-link { padding:7px 13px;border-radius:5px;font-size:13px;white-space:nowrap; }
+footer .credit-link { color:var(--green);font-weight:600;text-decoration:underline;text-underline-offset:3px; }
 .hero-actions { gap:10px;margin-top:26px; }
 .hero-actions .button { min-height:44px;justify-content:center;padding:10px 24px;border-radius:5px;font-size:14px;font-weight:500;transition:background-color .18s,border-color .18s; }
 .hero-secondary { background:transparent;border-color:#c8cec0;color:var(--green); }
@@ -197,6 +199,8 @@ a.scene-link:hover .scene-caption,a.scene-link:focus-visible .scene-caption { co
  .scene-caption { font-size:12px;min-height:3.75em; }
 }
 @media(max-width:680px) {
+ .nav-inner { justify-content:space-between; }
+ .site-header .code-link { padding:5px 11px;font-size:12px; }
  .site-header nav { justify-content:space-between;gap:0; }
  .site-header nav a { padding:6px 10px; }
  .hero-actions { display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:280px;margin-inline:auto; }

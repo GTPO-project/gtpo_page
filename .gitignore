@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+*.pem
+id_ed25519*
+qa/
+dist/assets/videos/*.zip
+dist/**/*.pdf
+dist/**/*.csv
+dist/**/*.xlsx
